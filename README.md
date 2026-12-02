@@ -24,6 +24,6 @@
 
 Откройте `index.html` через расширение Live Server в VS Code.
 
-GitHub Pages: https://ashurvel-rgb.github.io/kr4-js-shop/
+GitHub Pages: 
 
-Автор: Велиханов Ашурбег Мадрудинович, группа ЭФБО-17-25.
+Автор: Колунов Алексей Олегович, группа ЭФБО-17-25.
